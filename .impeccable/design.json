@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T18:40:00Z",
+  "title": "Design System: Katorzinha",
+  "extensions": {
+    "colorMeta": {
+      "leaf-green": {
+        "role": "primary",
+        "displayName": "Deep Leaf Green",
+        "canonical": "#365c46"
+      },
+      "soft-sage": {
+        "role": "secondary",
+        "displayName": "Soft Sage",
+        "canonical": "#7a987a"
+      },
+      "scarlet": {
+        "role": "tertiary",
+        "displayName": "Dry Scarlet",
+        "canonical": "#b64635"
+      },
+      "warm-ground": {
+        "role": "neutral",
+        "displayName": "Warm Ground",
+        "canonical": "#f4ebdd"
+      },
+      "paper-plate": {
+        "role": "neutral",
+        "displayName": "Paper Plate",
+        "canonical": "#fbf8f0"
+      },
+      "folio-cream": {
+        "role": "neutral",
+        "displayName": "Folio Cream",
+        "canonical": "#f8f3e8"
+      },
+      "sage-surface": {
+        "role": "neutral",
+        "displayName": "Sage Surface",
+        "canonical": "#e8eee4"
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#282821"
+      },
+      "sepia": {
+        "role": "neutral",
+        "displayName": "Sepia",
+        "canonical": "#877965"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Sepia Rule",
+        "canonical": "#b9ac94"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "IM Fell English",
+        "purpose": "Expressive page and section headings, product names, and key totals."
+      },
+      "body": {
+        "displayName": "Source Sans 3",
+        "purpose": "Navigation, labels, figures, instructions, and everyday content."
+      }
+    },
+    "motion": [
+      {
+        "name": "surface-state",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Subtle hover and selected-state color transitions."
+      },
+      {
+        "name": "budget-usage",
+        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Communicate changes to the monthly budget usage bar."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-shell",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile-navigation",
+        "value": "760px"
+      },
+      {
+        "name": "narrow-layout",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Active navigation link",
+      "kind": "nav",
+      "refersTo": "nav-active",
+      "description": "Marks the current page with a paper surface and leaf-green text.",
+      "html": "<a class=\"sidebar-link\" aria-current=\"page\">Visão geral</a>",
+      "css": ".sidebar-link[aria-current=\"page\"] { border-color: #d7cebe; background: #f4ebdd; color: #365c46; }"
+    },
+    {
+      "name": "Selected product plate",
+      "kind": "custom",
+      "refersTo": "product-plate-selected",
+      "description": "Selectable illustrated sample that drives the monthly comparison chart.",
+      "html": "<button class=\"product-plate\" aria-pressed=\"true\"><span class=\"product-plate-name\">Banana desidratada</span><span class=\"product-plate-value\">R$ 740,00</span><span class=\"product-plate-units\">Exemplo fictício · 18 unidades</span></button>",
+      "css": ".product-plate { border: 1px solid #c7bca8; background: #fbf8f0; color: #282821; } .product-plate[aria-pressed=\"true\"] { border-color: #365c46; background: #eef0e5; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Botanical Folio",
+    "overview": "Katorzinha treats the business dashboard as a working folio of botanical product plates: measured, tactile, and easy to scan. IM Fell English supplies an archival print voice while Source Sans 3 keeps functional information clear. Warm paper, leaf green, sage, and fine sepia rules provide flat, legible structure. Synthetic sales, product, and debt examples stay distinct from expenses and budget saved by the user.",
+    "keyCharacteristics": [
+      "Botanical product illustrations and aligned product plates.",
+      "Warm paper surfaces, leaf green, sage, and restrained scarlet.",
+      "Flat panels with full sepia borders and clear data provenance."
+    ],
+    "rules": [
+      {
+        "name": "The Data Provenance Rule",
+        "body": "Keep all synthetic sales, product, and debt figures explicitly marked as examples.",
+        "section": "components"
+      },
+      {
+        "name": "The Flat Folio Rule",
+        "body": "Use tonal surfaces and full borders instead of decorative shadows or rounded cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the pairing of IM Fell English display type and Source Sans 3 functional text.",
+      "Do keep expense totals and budget connected to shared app state."
+    ],
+    "donts": [
+      "Don't present synthetic examples as saved records.",
+      "Don't imply future modules are working features."
+    ]
+  }
+}
